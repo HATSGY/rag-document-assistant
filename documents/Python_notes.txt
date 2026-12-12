@@ -1,0 +1,7 @@
+Python is a high-level programming language.
+
+Python is widely used in artificial intelligence,
+machine learning, and data science.
+
+Python supports libraries such as NumPy, Pandas,
+and Scikit-learn.

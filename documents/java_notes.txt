@@ -1,0 +1,7 @@
+Java is an object-oriented programming language.
+
+Java is widely used in enterprise applications,
+Android development, and backend systems.
+
+Java supports features such as inheritance,
+polymorphism, and encapsulation.
